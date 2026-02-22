@@ -75,4 +75,9 @@ public class Property {
                 ", pricePerSqFt=" + pricePerSqFt +
                 '}';
     }
+
+//    @Override
+//    public int compareTo(Property property) {
+//        return Double.compare(ge);
+//    }
 }
